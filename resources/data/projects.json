@@ -1,0 +1,68 @@
+[
+  {
+    "id": "sales-inventory",
+    "title": "Sales & Inventory Management System",
+    "description": "A Laravel-based web application for managing sales, products, and reports — built for a business needing real-time stock tracking and sales reporting.",
+    "tech": ["Laravel", "PHP", "MySQL", "Bootstrap"],
+    "screenshots": [
+      "/images/projects/sales-inventory/01-dashboard.png",
+      "/images/projects/sales-inventory/02-products.png",
+      "/images/projects/sales-inventory/03-reports.png"
+    ]
+  },
+  {
+    "id": "buildnest",
+    "title": "Buildnest — Seller & Buyer Marketplace Platform",
+    "description": "A Laravel-based marketplace platform where sellers list products for direct sale or open bidding, and buyers can purchase instantly or place competitive offers. Includes full order management and checkout flow for both sale types.",
+    "tech": ["Laravel", "PHP", "MySQL", "JavaScript"],
+    "screenshots": [
+      "/images/projects/buildnest/01-storefront.png",
+      "/images/projects/buildnest/02-admin-panel.png",
+      "/images/projects/buildnest/03-orders.png"
+    ]
+  },
+  {
+    "id": "ecommerce",
+    "title": "E-Commerce Management System",
+    "description": "A full-featured Laravel application for managing products, orders, customers, payments, and admin operations end-to-end.",
+    "tech": ["Laravel", "PHP", "MySQL", "JavaScript"],
+    "screenshots": [
+      "/images/projects/ecommerce/01-storefront.png",
+      "/images/projects/ecommerce/02-admin-panel.png",
+      "/images/projects/ecommerce/03-orders.png"
+    ]
+  },
+  {
+    "id": "restaurant",
+    "title": "Restaurant Management System",
+    "description": "A Laravel-based restaurant management platform for adding menu items, creating deals and offers, managing inventory and stock, and processing sales. Includes a live kitchen display screen where incoming orders appear in real time for kitchen staff to prepare and update.",
+    "tech": ["Laravel", "PHP", "MySQL", "JavaScript"],
+    "screenshots": [
+      "/images/projects/restaurant/01-storefront.png",
+      "/images/projects/restaurant/02-admin-panel.png",
+      "/images/projects/restaurant/03-orders.png"
+    ]
+  },
+  {
+    "id": "hospital-trust",
+    "title": "Hospital & Trust Management System",
+    "description": "A Laravel-based system managing hospital and trust operations — patients, doctors, staff attendance, appointments, and medicine stock with welfare management support.",
+    "tech": ["Laravel", "PHP", "MySQL"],
+    "screenshots": [
+      "/images/projects/hospital-trust/01-dashboard.png",
+      "/images/projects/hospital-trust/02-patients.png",
+      "/images/projects/hospital-trust/03-appointments.png"
+    ]
+  },
+  {
+    "id": "eschool",
+    "title": "E-School Management System",
+    "description": "A Laravel project handling students, teachers, attendance, and exams for an educational institution.",
+    "tech": ["Laravel", "PHP", "MySQL"],
+    "screenshots": [
+      "/images/projects/eschool/01-dashboard.png",
+      "/images/projects/eschool/02-students.png",
+      "/images/projects/eschool/03-attendance.png"
+    ]
+  }
+]

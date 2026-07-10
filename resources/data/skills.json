@@ -1,0 +1,6 @@
+{
+  "Frontend": ["HTML5", "CSS3", "JavaScript", "Bootstrap", "Tailwind CSS"],
+  "Backend": ["Laravel", "PHP", "Node.js", "REST APIs", "Blade"],
+  "Database": ["MySQL", "SQLite"],
+  "Tools": ["Git", "GitHub", "MS Office", "Canva", "UI/UX Basics"]
+}

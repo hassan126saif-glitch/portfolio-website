@@ -1,0 +1,25 @@
+[
+  {
+    "company": "Growmify",
+    "role": "Backend Laravel Developer",
+    "dates": "April 2026 – Present",
+    "location": "Gujranwala, Pakistan",
+    "points": [
+      "Leading development of a complex motor/vehicle management platform, handling both backend architecture and frontend implementation.",
+      "Building and maintaining full Laravel-stack features — database design, business logic, APIs, and responsive UI.",
+      "Working directly with stakeholders to translate business requirements into technical solutions."
+    ]
+  },
+  {
+    "company": "BahesTech",
+    "role": "Full Stack Developer",
+    "dates": "January 2025 – April 2026",
+    "location": "Gujranwala, Pakistan",
+    "points": [
+      "Developed and maintained scalable web applications using Laravel, PHP, JavaScript, and Node.js.",
+      "Designed and implemented responsive frontend interfaces ensuring seamless user experience.",
+      "Integrated and optimized databases (MySQL, SQLite) for high performance.",
+      "Contributed to project planning, leadership, and problem-solving, improving efficiency and client satisfaction."
+    ]
+  }
+]
